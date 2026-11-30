@@ -3,12 +3,12 @@ title: "Is It Normal for Your Eyes to Water When You Read for a Long Time?"
 category: "Skin & Senses"
 pubDate: 2026-11-09
 description: "Yes, eyes often water during long reading sessions because reduced blinking dries the surface and triggers protective reflex tears. Learn the science, common triggers, and simple ways to ease it."
-image: "/images/articles/is-it-normal-for-your-eyes-to-water-when-you-read-for-a-long-time.jpg"
+image: "/images/articles/is-it-normal-for-your-eyes-to-water-when-you-read-for-a-long-time.webp"
 ---
 
 <figure style="margin:35px auto; text-align:center;">
   <img
-    src="/images/articles/is-it-normal-for-your-eyes-to-water-when-you-read-for-a-long-time.jpg"
+    src="/images/articles/is-it-normal-for-your-eyes-to-water-when-you-read-for-a-long-time.webp"
     alt="Close-up of eyes watering slightly while reading"
     loading="lazy"
     style="
