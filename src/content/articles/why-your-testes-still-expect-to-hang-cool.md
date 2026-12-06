@@ -128,7 +128,7 @@ If a varicocele is already on the chart, ask whether it is the kind that changes
 
 Fever and illness are not lifestyle failures. After a high fever, give the factory a cycle or two before reading a single semen analysis as destiny.
 
-Evening cool air on the skin is not a scrotal protocol. It is a reminder that the whole body still knows how to dump heat when it is allowed to, a theme that also lives in <a href="https://research.betterhealthfacts.com/articles/why-your-skin-still-expects-weather/">why the skin barrier still expects weather</a>.
+Evening cool air on the skin is not a scrotal protocol. It is a reminder that the whole body still knows how to dump heat when it is allowed to, a theme that also lives in why the skin barrier still expects weather.
 
 ## When to See a Doctor
 

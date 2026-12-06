@@ -63,7 +63,7 @@ Alcohol the evening before adds two insults: it is a diuretic, so the mucosa sta
 
 Late talking, shouting, or a dry, heated room stacks load onto a surface that then has eight hours to swell instead of recover. Teachers and singers often notice the difference between a quiet evening and a loud one more clearly than anyone else, because they have a better memory of what their instrument should feel like at 8 a.m.
 
-Dehydration from the day before matters more than people think. The cover’s viscosity depends on water. A person who finished the evening under-hydrated, then slept in dry air, starts with both a heavier and a stickier fold. The same logic shows up in <a href="https://research.betterhealthfacts.com/articles/is-it-normal-to-wake-up-with-a-dry-mouth/">morning dry mouth</a>: overnight salivary flow falls, and whatever moisture was left is asked to last until breakfast.
+Dehydration from the day before matters more than people think. The cover’s viscosity depends on water. A person who finished the evening under-hydrated, then slept in dry air, starts with both a heavier and a stickier fold. The same logic shows up in morning dry mouth: overnight salivary flow falls, and whatever moisture was left is asked to last until breakfast.
 
 Caffeine is a milder factor. It is not a reliable desiccant at ordinary doses for most people, but it can add to an already dry night if fluid intake was low.
 

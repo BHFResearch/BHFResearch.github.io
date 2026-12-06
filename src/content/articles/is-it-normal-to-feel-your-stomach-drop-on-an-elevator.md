@@ -53,7 +53,7 @@ Ernst Mach, in the nineteenth century, was already using elevators and falling f
 
 The reason the feeling fades so quickly is that otoliths and viscera both adapt to a new constant velocity. Once the cabin is moving at a steady rate, the crystals sit as they do at rest, the organs rest in their slings, and the brain treats the new speed as the new zero. That is why you cannot feel how fast a smooth elevator is traveling — only when it starts, slows, or changes direction.
 
-There is a small blood-flow piece as well. A downward start slightly unloads the vessels of the legs for a moment; an upward start does the reverse. Baroreceptors notice. In a healthy person the adjustment is invisible. In someone already close to <a href="https://research.betterhealthfacts.com/articles/is-it-normal-to-get-lightheaded-when-you-stand-up/">orthostatic lightheadedness</a>, the same half-second can add a flicker of gray at the edges of vision.
+There is a small blood-flow piece as well. A downward start slightly unloads the vessels of the legs for a moment; an upward start does the reverse. Baroreceptors notice. In a healthy person the adjustment is invisible. In someone already close to orthostatic lightheadedness, the same half-second can add a flicker of gray at the edges of vision.
 
 ## Less Common but Serious
 

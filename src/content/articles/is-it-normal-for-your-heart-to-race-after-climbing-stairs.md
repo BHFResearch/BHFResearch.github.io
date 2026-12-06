@@ -43,7 +43,7 @@ Stair climbing is essentially a brief, vertical workout. Muscle oxygen demand ri
 
 Once you stop, parasympathetic tone returns and the rate falls. Heart-rate recovery studies that use stair climbing as a natural test show that a healthy drop usually begins within the first minute. If your heart is still racing hard five or ten minutes later after only one or two ordinary flights, the recovery signal is slower than expected.
 
-This response is closely related to the same systems that adjust when you stand up or start walking. You can read more about the sinus node’s preference for ordinary movement in our piece on <a href="https://research.betterhealthfacts.com/articles/why-your-sinus-node-still-expects-a-walk/">why your sinus node still expects a walk</a>, and about the blood-flow changes that can cause lightheadedness on standing in <a href="https://research.betterhealthfacts.com/articles/is-it-normal-to-get-lightheaded-when-you-stand-up/">is it normal to get lightheaded when you stand up</a>.
+This response is closely related to the same systems that adjust when you stand up or start walking. You can read more about the sinus node’s preference for ordinary movement in our piece on <a href="https://research.betterhealthfacts.com/articles/why-your-sinus-node-still-expects-a-walk/">why your sinus node still expects a walk</a>, and about the blood-flow changes that can cause lightheadedness on standing in is it normal to get lightheaded when you stand up.
 
 ### When to Worry
 

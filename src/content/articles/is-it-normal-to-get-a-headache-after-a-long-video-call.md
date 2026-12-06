@@ -73,7 +73,7 @@ These patterns are uncommon but should be checked by a clinician.
 - High stress or the social effort of “performing” on camera, which increases muscle tension
 - Multiple calls in a row with almost no break between them
 
-If you also notice dry or gritty eyes during ordinary screen time, the same mechanisms are usually at work. Related reading on how screens affect blinking and tear film can help: [Why Your Blink Rate Still Expects Outdoor Scanning](https://research.betterhealthfacts.com/articles/why-your-blink-rate-still-expects-outdoor-scanning/) and [Why Your Tear Film Still Expects a Full Blink](https://research.betterhealthfacts.com/articles/why-your-tear-film-still-expects-a-full-blink/).
+If you also notice dry or gritty eyes during ordinary screen time, the same mechanisms are usually at work. Related reading on how screens affect blinking and tear film can help: Why Your Blink Rate Still Expects Outdoor Scanning and [Why Your Tear Film Still Expects a Full Blink](https://research.betterhealthfacts.com/articles/why-your-tear-film-still-expects-a-full-blink/).
 
 ## When to Worry
 

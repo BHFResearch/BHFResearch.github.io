@@ -78,7 +78,7 @@ image: "/images/articles/is-it-normal-to-wake-up-with-puffy-eyes.webp"
 <li>Gently rinse the face with cool water or apply a cool (not ice-cold) compress for a minute or two after waking.</li>
 <li>Address any seasonal allergies that produce nasal congestion.</li>
 </ul>
-<p>People who also experience other positional effects during sleep, such as <a href="https://research.betterhealthfacts.com/articles/is-it-normal-for-your-hands-to-feel-numb-after-sleeping-on-your-side/">hands that feel numb after sleeping on their side</a> or <a href="https://research.betterhealthfacts.com/articles/is-it-normal-for-your-neck-to-feel-stiff-after-sleeping-on-your-side/">a stiff neck after side sleeping</a>, often find that the same pillow and head-elevation changes help more than one issue at once.</p>
+<p>People who also experience other positional effects during sleep, such as <a href="https://research.betterhealthfacts.com/articles/is-it-normal-for-your-hands-to-feel-numb-after-sleeping-on-your-side/">hands that feel numb after sleeping on their side</a> or a stiff neck after side sleeping, often find that the same pillow and head-elevation changes help more than one issue at once.</p>
 
 <h2>When to See a Doctor</h2>
 <p>If the puffiness is new, persistent, or joined by other symptoms such as fatigue that does not match your sleep, changes in urination, or unexplained weight gain, a straightforward check of thyroid function, kidney markers, or sleep quality can be reassuring. Most of the time the conversation ends with confirmation that the pattern is ordinary. The goal is simply to rule out the less common contributors when the everyday explanations do not fit.</p>

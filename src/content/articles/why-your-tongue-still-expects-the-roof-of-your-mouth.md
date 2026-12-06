@@ -49,7 +49,7 @@ Melvin Moss framed the same idea as a functional matrix. Bone, he argued, adapts
 
 For most of human history the default was a closed mouth and a working nose. Walking, carrying, and cool outdoor air all favor nasal breathing at rest. Speech uses the mouth in bursts, then the tongue returns to the palate. Chewing tough food, as Daniel Lieberman and Robert Corruccini have argued from fossil jaws and from populations that still eat a harder diet, kept the dental arches broader. A broader arch gives the tongue more roof to rest on. The system was circular in a useful way: chew, widen, rest the tongue up, breathe through the nose, swallow against the palate.
 
-Night was not a separate design. People still had colds and blocked noses. They did not spend eight hours in a dry room with the jaw dropped because the day had trained an open-mouth rest. Saliva and nasal humidity were the overnight plan. A dry mouth on waking is often the receipt for a night that plan was skipped, which is why <a href="https://research.betterhealthfacts.com/articles/is-it-normal-to-wake-up-with-a-dry-mouth/">waking with a dry mouth</a> tracks mouth breathing more than thirst alone.
+Night was not a separate design. People still had colds and blocked noses. They did not spend eight hours in a dry room with the jaw dropped because the day had trained an open-mouth rest. Saliva and nasal humidity were the overnight plan. A dry mouth on waking is often the receipt for a night that plan was skipped, which is why waking with a dry mouth tracks mouth breathing more than thirst alone.
 
 ## What Modern Life Changed
 

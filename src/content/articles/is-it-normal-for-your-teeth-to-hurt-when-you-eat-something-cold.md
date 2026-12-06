@@ -65,7 +65,7 @@ David H. Pashley later measured how open those tubes really are. Conductance thr
 
 Why cold more than heat? Cold produces a rapid outward flux. A-delta fibers, which carry sharp, well-localized pain, are especially good at reporting that. Heat-driven inward flow is slower and more often involves C fibers, which feel duller. That is why ice cream is a better unmasker than soup.
 
-The same mouth can be quiet for years and then become theatrical after one change: a new acidic habit, a winter of mouth breathing, a bleaching tray, or a cleaning that stripped a smear layer the tubules had been hiding behind. Saliva normally supplies calcium and phosphate that can reseal some openings. When flow is low — dry mouth, many medications, mouth breathing at night — that repair is slower. The glands still expect chewing and a real bolus, a theme we laid out in <a href="https://research.betterhealthfacts.com/articles/why-your-saliva-still-expects-you-to-chew/">why saliva still expects you to chew</a>; sipping only iced drinks does not give them the same briefing.
+The same mouth can be quiet for years and then become theatrical after one change: a new acidic habit, a winter of mouth breathing, a bleaching tray, or a cleaning that stripped a smear layer the tubules had been hiding behind. Saliva normally supplies calcium and phosphate that can reseal some openings. When flow is low — dry mouth, many medications, mouth breathing at night — that repair is slower. The glands still expect chewing and a real bolus, a theme we laid out in why saliva still expects you to chew; sipping only iced drinks does not give them the same briefing.
 
 <h2>Less Common but Serious</h2>
 

@@ -47,7 +47,7 @@ People who have the fullness pattern often notice it runs in the family. A paren
 
 **Already-sensitive nasal lining.** If you are mid-cold, in pollen season, or living in dry indoor air, the threshold for a sneeze is lower. A full meal or a peppery bite only has to nudge a lining that was ready to fire. The meal gets the blame. The priming was already there.
 
-**Fast eating and swallowed air.** Large bites, talking, and carbonated drinks increase belching and palatal tickle. A sneeze in that setting is often a palate event, cousin to the [hiccups some people get after eating](https://research.betterhealthfacts.com/articles/is-it-normal-to-get-hiccups-after-eating/).
+**Fast eating and swallowed air.** Large bites, talking, and carbonated drinks increase belching and palatal tickle. A sneeze in that setting is often a palate event, cousin to the hiccups some people get after eating.
 
 ## Why This Happens
 

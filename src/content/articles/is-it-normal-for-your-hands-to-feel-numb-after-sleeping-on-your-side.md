@@ -68,7 +68,7 @@ image: "/images/articles/is-it-normal-for-your-hands-to-feel-numb-after-sleeping
 <li>Place a small pillow or folded towel in front of your chest so the top arm rests on it instead of collapsing across your body.</li>
 <li>Keep the bottom arm slightly forward rather than fully under the pillow or torso.</li>
 <li>Choose a pillow that keeps your neck roughly in line with your spine—neither too high nor flat.</li>
-<li>If you often wake numb, try a short “reset” before sleep: gentle neck side-bends and shoulder rolls to ease daytime tension. Related neck stiffness after side sleeping is common and responds to the same alignment ideas: <a href="https://research.betterhealthfacts.com/articles/is-it-normal-for-your-neck-to-feel-stiff-after-sleeping-on-your-side/">neck stiffness after side sleeping</a>.</li>
+<li>If you often wake numb, try a short “reset” before sleep: gentle neck side-bends and shoulder rolls to ease daytime tension. Related neck stiffness after side sleeping is common and responds to the same alignment ideas: neck stiffness after side sleeping.</li>
 <li>Stay warm enough that your hands are not chilled; mild cold can make the sensation feel stronger.</li>
 <li>On waking, simply open and close the hands, roll the shoulders, and give the arm a gentle shake—movement restores the signal quickly.</li>
 </ul>

@@ -31,7 +31,7 @@ Snoring is tissue vibration, not a lung noise. Air has to pass a soft, collapsib
 
 The typical pattern is positional and obvious to anyone sharing the room. Quiet, or a soft breath, while you lie on either side. Within a minute or two of rolling supine, a low flutter or a louder rasp starts. It may pause when you swallow, shift a pillow, or half-wake and turn. It often returns the next time you settle on your back.
 
-You may wake with a dry mouth or a dry throat, because the same jaw drop that narrows the airway also favors mouth breathing. That morning dryness is the same problem described in [why you wake up with a dry mouth](https://research.betterhealthfacts.com/articles/is-it-normal-to-wake-up-with-a-dry-mouth/). A partner may notice brief quieter gaps, then a snort, only in the back position. Occasional gaps like that can still be simple snoring. Repeated gasping, choking, or long silent pauses are a different category, covered below.
+You may wake with a dry mouth or a dry throat, because the same jaw drop that narrows the airway also favors mouth breathing. That morning dryness is the same problem described in why you wake up with a dry mouth. A partner may notice brief quieter gaps, then a snort, only in the back position. Occasional gaps like that can still be simple snoring. Repeated gasping, choking, or long silent pauses are a different category, covered below.
 
 What it usually is not: a snore that is equally loud on your side, your stomach, and propped up in a chair. Position-independent snoring is more likely to involve a narrower baseline airway, nasal blockage, or a heavier tongue and neck, not gravity alone.
 

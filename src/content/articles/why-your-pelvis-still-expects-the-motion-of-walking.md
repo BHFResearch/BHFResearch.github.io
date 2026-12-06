@@ -110,7 +110,7 @@ You do not need long workouts. The goal is to restore the frequent, small moveme
 - When you sit, change positions often and avoid keeping a wallet or phone under one hip.
 - Include a short walk before and after longer drives or meetings so the transition is less abrupt.
 
-These habits reintroduce the loading cycles that keep the SI joints and surrounding muscles responsive. Related guidance appears in the articles on [why your pelvic floor still expects a daily squat and walk](https://research.betterhealthfacts.com/articles/why-your-pelvic-floor-still-expects-a-daily-squat-and-walk/) and [why your glutes still expect hills and deep extension](https://research.betterhealthfacts.com/articles/why-your-glutes-still-expect-hills-and-deep-extension/).
+These habits reintroduce the loading cycles that keep the SI joints and surrounding muscles responsive. Related guidance appears in the articles on why your pelvic floor still expects a daily squat and walk and [why your glutes still expect hills and deep extension](https://research.betterhealthfacts.com/articles/why-your-glutes-still-expect-hills-and-deep-extension/).
 
 ## When to See a Doctor
 

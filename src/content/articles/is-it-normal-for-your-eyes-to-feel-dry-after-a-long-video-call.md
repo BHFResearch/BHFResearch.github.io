@@ -73,7 +73,7 @@ image: "/images/articles/is-it-normal-for-your-eyes-to-feel-dry-after-a-long-vid
 <li>Take the contacts out if the call will run more than an hour or two.</li>
 </ul>
 
-<p>These small changes restore the conditions the tear film expects. They also line up with the broader pattern described in <a href="https://research.betterhealthfacts.com/articles/why-your-blink-rate-still-expects-outdoor-scanning/">why blink rate still expects outdoor scanning</a>.</p>
+<p>These small changes restore the conditions the tear film expects. They also line up with the broader pattern described in why blink rate still expects outdoor scanning.</p>
 
 <h2>When to See a Doctor</h2>
 <p>If simple habit changes and occasional lubricating drops do not bring relief within a couple of weeks, or if the dryness is accompanied by other eye symptoms, an optometrist or ophthalmologist can check tear-film break-up time, meibomian gland function, and rule out other causes. Most people never need more than that.</p>

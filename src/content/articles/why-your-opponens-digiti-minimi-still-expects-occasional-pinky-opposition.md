@@ -37,7 +37,7 @@ image: "/images/articles/why-your-opponens-digiti-minimi-still-expects-occasiona
 
 <p>For most of human history the hand was rarely in a neutral typing posture. People carried loads with a diagonal grip, climbed, shaped stone and wood, stripped bark, held infants, and manipulated tools that required the pinky to press inward for stability. Each of those actions loaded the opponens digiti minimi repeatedly throughout the day.</p>
 
-<p>The muscle is small, but it is part of a larger system that also includes the <a href="https://research.betterhealthfacts.com/articles/why-your-hypothenar-muscles-still-expect-occasional-pinky-grip/">hypothenar group</a> and the better-known <a href="https://research.betterhealthfacts.com/articles/why-your-opponens-pollicis-still-expects-occasional-true-opposition/">opponens pollicis</a> on the thumb side. Together they create the “cup” that lets the hand conform to a stone, a branch, or a tool handle. When those demands disappeared, the muscle did not shrink overnight. It simply sits quieter, still wired for the old pattern.</p>
+<p>The muscle is small, but it is part of a larger system that also includes the <a href="https://research.betterhealthfacts.com/articles/why-your-hypothenar-muscles-still-expect-occasional-pinky-grip/">hypothenar group</a> and the better-known opponens pollicis on the thumb side. Together they create the “cup” that lets the hand conform to a stone, a branch, or a tool handle. When those demands disappeared, the muscle did not shrink overnight. It simply sits quieter, still wired for the old pattern.</p>
 
 <h2>What Modern Life Does Instead</h2>
 

@@ -69,7 +69,7 @@ Sinus infection can make the forehead ache when you bend or when cold air hits t
 
 ## Hidden Triggers
 
-Eating while you are already slightly dehydrated, so any vascular headache sits closer to threshold. A skipped meal the same afternoon, which has its own [hunger-headache pattern](https://research.betterhealthfacts.com/articles/is-it-normal-to-get-a-headache-when-you-skip-a-meal/). Rushing a frozen dessert in cold wind, so palate and inhaled air both chill. A straw habit that bypasses the tongue and hits the soft palate. Dental cold sensitivity can ride along: a cracked tooth or receded root zings at the same moment, and the two pains get blended into one “brain” complaint. Jaw clenching on the cone adds a temple ache that outlasts the freeze.
+Eating while you are already slightly dehydrated, so any vascular headache sits closer to threshold. A skipped meal the same afternoon, which has its own hunger-headache pattern. Rushing a frozen dessert in cold wind, so palate and inhaled air both chill. A straw habit that bypasses the tongue and hits the soft palate. Dental cold sensitivity can ride along: a cracked tooth or receded root zings at the same moment, and the two pains get blended into one “brain” complaint. Jaw clenching on the cone adds a temple ache that outlasts the freeze.
 
 Alcohol the night before, poor sleep, and a bright hot day all lower the threshold for any short headache. They do not create the reflex. They make the same spoonful more noticeable.
 

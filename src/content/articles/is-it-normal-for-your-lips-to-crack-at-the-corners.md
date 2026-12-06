@@ -49,7 +49,7 @@ Dry indoor air still matters, but in a roundabout way. Chapped lips invite licki
 
 Lip licking is the loop most people can feel. The crack stings, the tongue wets it, the sting eases for a minute, and the skin stays macerated. Flavored balms and mint can make the urge stronger.
 
-Mouth breathing does the overnight version. A blocked nose, a habit of sleeping with the lips parted, or a very dry room leaves saliva at the angles by morning. People who [wake with a dry mouth](https://research.betterhealthfacts.com/articles/is-it-normal-to-wake-up-with-a-dry-mouth/) or who [drool on the pillow](https://research.betterhealthfacts.com/articles/is-it-normal-to-drool-when-you-sleep/) are describing the same airway story from two sides. One side of the mouth dries. The downhill corner stays wet.
+Mouth breathing does the overnight version. A blocked nose, a habit of sleeping with the lips parted, or a very dry room leaves saliva at the angles by morning. People who wake with a dry mouth or who [drool on the pillow](https://research.betterhealthfacts.com/articles/is-it-normal-to-drool-when-you-sleep/) are describing the same airway story from two sides. One side of the mouth dries. The downhill corner stays wet.
 
 Orthodontic brackets, a new retainer, and wide smiles during a speech-heavy week all tug the commissure. So does a mask that sits damp against the angles for hours, a pattern many people noticed when face coverings were constant. Thumb-sucking or pacifier use does the childhood version, with saliva held in the fold.
 

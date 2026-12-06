@@ -43,7 +43,7 @@ image: "/images/articles/why-your-pronator-teres-still-expects-occasional-hard-t
 
 <p>The result is not usually dramatic weakness, but a gradual loss of easy capacity. The muscle can become shorter or less responsive from prolonged static postures, or it can fatigue quickly when a rare hard turn is suddenly required. People who do repetitive pronation at work (certain assembly jobs, constant screwdriver use, or racket sports) can overuse the same muscle and develop medial elbow pain, sometimes called golfer’s elbow. Both underuse and overuse create problems; the ancestral pattern was varied, intermittent loading.</p>
 
-<p>Related reading on the deeper companion muscle: <a href="https://research.betterhealthfacts.com/articles/why-your-pronator-quadratus-still-expects-occasional-forearm-twists/">Why Your Pronator Quadratus Still Expects Occasional Forearm Twists</a>.</p>
+<p>Related reading on the deeper companion muscle: Why Your Pronator Quadratus Still Expects Occasional Forearm Twists.</p>
 
 <h2>Common Everyday Sensations</h2>
 

@@ -42,7 +42,7 @@ image: "/images/articles/is-it-normal-for-your-mouth-to-burn-after-eating-spicy-
 <li>Eating on an empty stomach or with little other food to dilute it</li>
 <li>Individual differences in TRPV1 sensitivity, which vary from person to person</li>
 </ul>
-<p>The same nerves also trigger related normal reactions such as a runny nose or facial flushing. Those are covered in more detail in our pieces on <a href="https://research.betterhealthfacts.com/articles/is-it-normal-to-get-a-runny-nose-from-spicy-food/">spicy-food runny nose</a> and <a href="https://research.betterhealthfacts.com/articles/is-it-normal-for-your-face-to-flush-when-you-eat-spicy-food/">face flushing with spicy food</a>.</p>
+<p>The same nerves also trigger related normal reactions such as a runny nose or facial flushing. Those are covered in more detail in our pieces on <a href="https://research.betterhealthfacts.com/articles/is-it-normal-to-get-a-runny-nose-from-spicy-food/">spicy-food runny nose</a> and face flushing with spicy food.</p>
 
 <h2>Less Common but Serious Causes</h2>
 <p>True injury is rare with ordinary cuisine, but a few situations deserve attention. Extremely concentrated extracts or pure capsaicin (sometimes used in challenges or industrial settings) can cause more intense and longer-lasting irritation. People with active mouth ulcers, oral thrush, or recent dental work may find even moderate spice markedly more painful because the protective surface is already compromised. Burning mouth syndrome is a separate chronic condition in which people feel a persistent burn without an obvious food trigger; that is different from the short-lived reaction after a spicy meal.</p>

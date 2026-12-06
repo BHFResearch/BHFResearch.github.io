@@ -53,7 +53,7 @@ image: "/images/articles/perfume-headache.jpg"
 
 <p>Cleaning sprays and plug-in fresheners sit in the same category. The label says fragrance. The nose reads irritant.</p>
 
-<p>A migraine day lowers the threshold. If you already slept badly, skipped a meal, or felt a weather shift, a scent that you tolerate on a good day can finish the job. Meal-skip patterns are outlined in <a href="https://research.betterhealthfacts.com/articles/is-it-normal-to-get-a-headache-when-you-skip-a-meal/">why a skipped meal can start a headache</a>, and pressure shifts in <a href="https://research.betterhealthfacts.com/articles/why-weather-changes-give-you-a-headache/">why weather changes give you a headache</a>.</p>
+<p>A migraine day lowers the threshold. If you already slept badly, skipped a meal, or felt a weather shift, a scent that you tolerate on a good day can finish the job. Meal-skip patterns are outlined in why a skipped meal can start a headache, and pressure shifts in <a href="https://research.betterhealthfacts.com/articles/why-weather-changes-give-you-a-headache/">why weather changes give you a headache</a>.</p>
 
 <p>A recent cold can also make ordinary smells feel harsh for a while, even after congestion fades. That is usually a recovering nose, not a new allergy to every bottle on the shelf.</p>
 

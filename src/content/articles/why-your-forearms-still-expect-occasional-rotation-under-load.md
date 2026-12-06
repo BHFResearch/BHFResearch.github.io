@@ -37,7 +37,7 @@ image: "/images/articles/why-your-forearms-still-expect-occasional-rotation-unde
 
 <p>Modern life removed most of that demand. A keyboard and mouse keep the forearm in a relatively fixed, usually pronated or near-neutral position for hours. Steering a car, holding a phone, or resting on a desk involves almost no deliberate loaded rotation. The joints and muscles still have the range and the capacity; they simply receive far less of the specific loading they were shaped for. This is the classic evolutionary mismatch pattern seen in other parts of the body that once experienced frequent, varied use.</p>
 
-<p>Related everyday mismatches include the way <a href="https://research.betterhealthfacts.com/articles/why-your-wrists-still-expect-occasional-side-to-side-loading/">wrists still expect occasional side-to-side loading</a> and the way <a href="https://research.betterhealthfacts.com/articles/why-your-forearms-still-expect-occasional-rest-from-gripping/">forearms still expect occasional rest from continuous gripping</a>.</p>
+<p>Related everyday mismatches include the way wrists still expect occasional side-to-side loading and the way <a href="https://research.betterhealthfacts.com/articles/why-your-forearms-still-expect-occasional-rest-from-gripping/">forearms still expect occasional rest from continuous gripping</a>.</p>
 
 <h2>What Happens When Rotation Is Rare</h2>
 

@@ -74,7 +74,7 @@ image: "/images/articles/is-it-normal-to-get-a-cramp-in-your-foot-at-night.jpg"
 <li>Avoid keeping the covers tightly tucked over pointed feet</li>
 <li>Add short walks or ankle circles if you sit for long periods</li>
 </ul>
-<p>People who already experience <a href="https://research.betterhealthfacts.com/articles/is-it-normal-for-your-calves-to-cramp-at-night/">nighttime calf cramps</a> often find the same habits help the feet as well. Those who notice <a href="https://research.betterhealthfacts.com/articles/is-it-normal-to-get-a-foot-cramp-when-you-point-your-toes/">cramps when they point their toes</a> during the day can use the same stretch as both treatment and prevention.</p>
+<p>People who already experience nighttime calf cramps often find the same habits help the feet as well. Those who notice <a href="https://research.betterhealthfacts.com/articles/is-it-normal-to-get-a-foot-cramp-when-you-point-your-toes/">cramps when they point their toes</a> during the day can use the same stretch as both treatment and prevention.</p>
 
 <h2>When to See a Doctor</h2>
 <p>Mention the cramps at a routine visit if they are frequent enough to disturb sleep. Bring a simple note of how often they occur, what you were doing that day, and any medicines you take. Blood tests for electrolytes, glucose, or thyroid function are sometimes useful, but many people improve with the practical steps above and never need further work-up.</p>

@@ -63,7 +63,7 @@ Some of the quietest risks are not the obvious soda.
 
 Sipping coffee or tea with sugar or syrup through a morning of meetings restarts the Stephan curve without ever feeling like a second breakfast. Citrus in the water bottle lowers pH for the whole commute. Sports drinks are built to be acidic and sweet so they taste good when you are already panting. Sour candies and gummy vitamins sit on enamel far longer than a bite of fruit. Wine with a long dinner is an acid exposure with low flow if alcohol is drying the mouth.
 
-Dry mouth multiplies every one of those. Antihistamines, some antidepressants, dehydration, mouth breathing, and a very dry office all cut the bicarbonate supply that is supposed to end the curve. People who wake with a [dry mouth](https://research.betterhealthfacts.com/articles/is-it-normal-to-wake-up-with-a-dry-mouth/) already start the day with a thinner mineral film.
+Dry mouth multiplies every one of those. Antihistamines, some antidepressants, dehydration, mouth breathing, and a very dry office all cut the bicarbonate supply that is supposed to end the curve. People who wake with a dry mouth already start the day with a thinner mineral film.
 
 Reflux is the internal version of the same problem. Acid that reaches the teeth at night, when flow is lowest, etches from the tongue side of the upper teeth. That pattern is a reason to mention heartburn to a dentist, not only a physician.
 
