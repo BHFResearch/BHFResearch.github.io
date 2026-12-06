@@ -22,7 +22,6 @@ image: "/images/articles/why-your-wrists-still-expect-occasional-pronation-and-s
     "
   />
 </figure>
-
 <p>You finish a long stretch of typing or scrolling and notice a dull tightness across the tops of your wrists or a sense that your hands feel “stuck.” When you finally turn a doorknob or flip a pan, the movement feels a little stiffer than it used to. This is a common modern pattern, not a sign that something is broken.</p>
 
 <p>Human wrists and forearms are built for repeated palm-down (pronation) and palm-up (supination) turning. Those motions let the hand orient tools, food, and objects in almost any direction. Hours spent with the palm facing a desk or phone screen leave that rotational system under-used. The joints and muscles still expect occasional full turns.</p>
