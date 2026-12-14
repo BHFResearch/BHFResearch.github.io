@@ -26,7 +26,6 @@ image: "/images/articles/is-it-normal-for-your-cheeks-to-feel-warm-after-drinkin
 You take the first few sips of a hot coffee and notice your cheeks start to feel warm, sometimes even a little flushed. For most people this is a brief, ordinary reaction to the temperature of the drink rather than a problem with the coffee itself.
 
 ## What This Feels Like
-
 The sensation is usually a mild to moderate warmth across both cheeks, sometimes spreading toward the nose or forehead. Skin may look slightly pinker or redder, though the color change is often more noticeable to you than to others. It typically begins within a minute or two of drinking and fades over the next 15–40 minutes as the thermal load settles. Some people also feel a light prickling or notice a bit of forehead dampness. The feeling is symmetric and matches the temperature of the drink more closely than the amount of caffeine.
 
 ## Common Causes
