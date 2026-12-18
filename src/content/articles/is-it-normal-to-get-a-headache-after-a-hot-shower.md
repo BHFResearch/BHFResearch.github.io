@@ -22,7 +22,6 @@ image: "/images/articles/is-it-normal-to-get-a-headache-after-a-hot-shower.webp"
     "
   />
 </figure>
-
 You step out of a long, steaming shower feeling clean and relaxed—until a dull pressure builds across your forehead or temples. For many people this is a familiar, short-lived annoyance rather than a warning sign. Heat changes blood flow, fluid balance, and muscle tone; those ordinary shifts are usually enough to explain a mild post-shower headache that fades within minutes to an hour.
 
 ## What This Symptom Feels Like
