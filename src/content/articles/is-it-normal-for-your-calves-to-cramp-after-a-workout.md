@@ -22,7 +22,6 @@ image: "/images/articles/is-it-normal-for-your-calves-to-cramp-after-a-workout.w
     "
   />
 </figure>
-
 You finish a solid run, a strength session, or a long hike, and minutes later your calf seizes into a hard, painful knot. It is one of the more memorable (and unpleasant) ways a workout can end. The good news is that this is extremely common and, in most cases, completely benign.
 
 ### What This Symptom Feels Like
